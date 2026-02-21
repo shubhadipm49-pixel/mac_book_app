@@ -1,5 +1,5 @@
 export const navLinks =[
-        {label : 'store'},
+        {label : 'Store'},
     {label : 'Mac'},
     {label : 'iPhone'},
     {label : 'Watch'},
